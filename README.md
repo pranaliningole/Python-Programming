@@ -1,250 +1,84 @@
-# Python Programming 🐍
+# Python Programming: Practice Programs and Mini Projects
 
-A structured repository documenting my journey of learning **Python programming through concepts, hands-on practice, and progressively challenging projects**.
+A collection of Python programs and mini projects that I built while learning Python from the ground up. Python is the foundation for my goal of working in Generative AI, so I started here: learning each concept and applying it through hands-on projects.
 
-This repository contains my Python fundamentals, topic-wise practice programs, mini projects, and projects built using different Python libraries and technologies.
-
-The repository is **continuously updated** as I learn new concepts, explore new libraries, and build more projects.
+[LinkedIn](https://www.linkedin.com/in/pranali-n-ingole/) | [GitHub](https://github.com/pranaliningole) | [GenAI Learning Repository](https://github.com/pranaliningole/genai-learning)
 
 ---
 
-## 🎯 Objective
+## About This Repository
 
-The main objective of this repository is to build a strong and practical foundation in Python by:
+This repository documents my early Python journey. For every topic I learned, I wrote practice programs and then built projects to apply the concept, moving from simple scripts to more complex programs.
 
-* 📚 Learning Python concepts systematically
-* 💻 Implementing concepts through coding practice
-* 🛠️ Building multiple projects for different topics
-* 🧠 Improving programming logic and problem-solving skills
-* 🔧 Learning and applying Python libraries
-* 🐛 Practicing debugging and error handling
-* 📈 Progressively working on more complex projects
+It contains only Python code: topic-wise practice programs and mini projects.
 
-This Python foundation will support my further learning in:
+## What I Built and Practiced
 
-**Machine Learning → Deep Learning → Generative AI → AI Engineering**
+- Programs for every core Python topic, from variables to classes
+- Mini projects combining several concepts in one working program
+- File-based programs that read, write and process data
+- Programs with proper error handling
+- Data analysis programs using NumPy and Pandas on a sample CSV file
+- Object-oriented programs using classes and objects
 
----
+## Repository Structure
 
-## 📚 Python Learning Areas
+| No. | Folder | Focus |
+|-----|--------|-------|
+| 01 | Modules, Comments & Pip | Modules, comments, installing packages |
+| 02 | Variables And Datatype | Data types and type casting |
+| 03 | Strings | String methods, slicing, escape sequences |
+| 04 | Lists and Tuples | Operations and a practice set |
+| 05 | Dictionary & Sets | Key-value data and set operations |
+| 06 | Conditional Expression | Decision making with if / elif / else |
+| 07 | Operators | Arithmetic, comparison and logical operators |
+| 08 | Loops | for and while loops |
+| 09 | File Handling | Reading and writing files |
+| 10 | Error Handling | try / except / finally |
+| 11 | Functions | Reusable, modular code |
+| 12 | Class | Classes and objects |
+| 13 | Numpy | Numerical computing with arrays |
+| 14 | Pandas | Data analysis using `DataSample.csv` |
+| 15 | OOPS | Object-oriented programming concepts |
+| 16 | Mini-Projects | Projects applying the concepts above |
 
-This repository covers Python programming from fundamentals to more advanced concepts.
+Supporting files: `Notes.txt` (my learning notes), `DataSample.csv` (sample data for Pandas), `output.txt` (file handling output).
 
-Some of the learning areas include:
+## Mini Projects
 
-* Modules, Comments & pip
-* Variables & Data Types
-* Strings
-* Lists & Tuples
-* Dictionaries & Sets
-* Conditional Statements
-* Operators
-* Loops
-* Functions
-* File Handling
-* Error & Exception Handling
-* Classes & Object-Oriented Programming
-* APIs & JSON
-* Databases & SQL
-* Numerical Computing
-* Data Analysis
-* Python Libraries
-* And many more topics as my learning progresses
+The `16_Mini-Projects` folder holds projects grouped by the concepts they use:
 
----
+| Area | Concepts applied |
+|------|------------------|
+| Variables and data types | Input, output, calculations |
+| Conditional statements | Decision-based programs |
+| Loops | Repetition and patterns |
+| Lists, dictionaries and conditionals | Storing and processing collections |
+| Functions | Modular program design |
+| Files and exceptions | Persistent data and safe error handling |
+| NumPy | Numerical operations |
+| Advanced Python | Combining multiple concepts |
 
-# 🛠️ Topic-Wise Projects
+## Concepts Covered
 
-Alongside learning individual concepts, I am building **multiple mini projects for different Python topics**.
+Python syntax, data types, strings, lists, tuples, dictionaries, sets, conditionals, operators, loops, functions, file handling, exception handling, classes, object-oriented programming, NumPy and Pandas.
 
-These projects are designed to gradually increase in complexity and help me apply concepts through practical implementation.
+## How to Run
 
-The repository currently contains projects related to areas such as:
-
-* Variables & Data Types
-* Conditional Statements
-* Loops
-* Lists, Dictionaries & Conditionals
-* Functions
-* File Handling & Exceptions
-* NumPy
-* Advanced Python
-* And additional topics that will be added over time
-
-More projects will be added as I continue learning and practicing.
-
----
-
-# 📦 Python Libraries
-
-As I progress beyond the Python fundamentals, I will also explore and build projects using different Python libraries and technologies.
-
-This may include libraries and tools for areas such as:
-
-* Numerical Computing
-* Data Analysis
-* Data Visualization
-* Machine Learning
-* APIs
-* Databases
-* Automation
-* And other Python ecosystems
-
-The library and project collection will **expand continuously** throughout my learning journey.
-
----
-
-# 📂 Repository Structure
-
-The repository is organized into topic-wise learning sections and project collections.
-
-```text
-Python-Programming/
-│
-├── Python-Fundamentals/
-│   ├── Modules-Comments-and-pip/
-│   ├── Variables-and-Data-Types/
-│   ├── Strings/
-│   ├── Lists-and-Tuples/
-│   ├── Dictionaries-and-Sets/
-│   ├── Conditional-Statements/
-│   ├── Operators/
-│   ├── Loops/
-│   ├── File-Handling/
-│   ├── Error-Handling/
-│   ├── Functions/
-│   └── Classes/
-│
-├── 17-Mini-Projects/
-│   ├── Variables/
-│   ├── Conditional-Statements/
-│   ├── Loops/
-│   ├── Lists-Dictionaries-Conditionals/
-│   ├── Functions/
-│   ├── Files-Exceptions/
-│   ├── Numpy/
-│   └── Advanced-Python/
-│
-└── README.md
+```bash
+git clone https://github.com/pranaliningole/Python-Programming.git
+cd Python-Programming
+pip install numpy pandas
+python path/to/program.py
 ```
 
-> The repository structure will evolve as new topics, libraries, and projects are added.
+Replace `path/to/program.py` with any program in the repository. Only the NumPy and Pandas folders need the extra libraries; everything else uses standard Python.
 
----
+## What Comes Next
 
-# 📈 Learning Progress
+Python was the first step. I am now building on it with Generative AI: working with APIs, JSON, LLMs and AI applications. That work is in a separate repository: [genai-learning](https://github.com/pranaliningole/genai-learning).
 
-### Python Fundamentals
+## Contact
 
-**Completed ✅**
-
-I have completed the core Python fundamentals and am applying them through hands-on programs and projects.
-
-### Topic-Wise Projects
-
-**Ongoing 🔄**
-
-I am continuously building multiple projects for different Python concepts and topics.
-
-### Python Libraries
-
-**Ongoing 🔄**
-
-I am gradually exploring different Python libraries and applying them through practical projects.
-
-### Overall Python Journey
-
-**Ongoing 🚀**
-
-This repository will continue to grow as I learn, practice, and build.
-
----
-
-# 🧠 Learning Approach
-
-My focus is not only on learning Python syntax, but on developing the ability to **think and solve problems using Python**.
-
-Through the projects in this repository, I am practicing:
-
-* Problem decomposition
-* Programming logic
-* Data structures
-* Functions and modular programming
-* File and data management
-* Exception handling
-* Debugging
-* Code organization
-* Object-oriented programming
-* Working with libraries
-* Building practical applications
-* Improving and extending existing programs
-
-The goal is to move from:
-
-**Learning Concepts → Practicing → Building Projects → Debugging → Improving → Building Independently**
-
----
-
-# 🚀 Future Learning Path
-
-Python is the foundation for my broader journey toward Artificial Intelligence.
-
-```text
-Python
-   ↓
-NumPy
-   ↓
-Pandas
-   ↓
-Data Analysis
-   ↓
-Statistics
-   ↓
-Machine Learning
-   ↓
-Deep Learning
-   ↓
-NLP
-   ↓
-Transformers & LLMs
-   ↓
-Generative AI
-   ↓
-AI Engineering
-```
-
-As I progress through these areas, this repository will continue to be updated with relevant Python practice and projects.
-
----
-
-# 🔄 Continuous Development
-
-This repository is **not a finished project**.
-
-I will continuously update it as I:
-
-* Learn new Python concepts
-* Add new topic-wise projects
-* Explore new Python libraries
-* Improve existing programs
-* Build more complex applications
-* Apply Python to Machine Learning and AI-related learning
-
-The contents of this repository will therefore evolve with my learning journey.
-
----
-
-# 🔗 Connect With Me
-
-* 💼 **LinkedIn:** [linkedin.com/in/pranali-n-ingole](https://www.linkedin.com/in/pranali-n-ingole/)
-* 🐙 **GitHub:** [github.com/pranaliningole](https://github.com/pranaliningole)
-
----
-
-## ⭐ About This Repository
-
-This repository represents my **ongoing Python programming journey** — from fundamental concepts and coding practice to topic-wise projects and exploration of Python libraries.
-
-It serves as the foundation for my continued learning in **Machine Learning, Deep Learning, Generative AI, and AI Engineering**.
-
-**Learn → Practice → Build → Debug → Improve → Repeat 🚀**
+- LinkedIn: [linkedin.com/in/pranali-n-ingole](https://www.linkedin.com/in/pranali-n-ingole/)
+- GitHub: [github.com/pranaliningole](https://github.com/pranaliningole)
