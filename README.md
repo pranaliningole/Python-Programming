@@ -1,103 +1,113 @@
-# C++ Programming Internship – CodSoft
+# Python Programming
 
-This repository contains the work completed during my **4-week C++ Programming Internship at CodSoft**. The internship provided an opportunity to strengthen my C++ programming fundamentals and gain practical experience by developing console-based applications.
+A structured collection of Python concepts, hands-on practice programs, and mini-projects developed while building a strong foundation in Python programming.
 
-Throughout the internship, I focused on applying programming concepts, improving problem-solving skills, and writing structured and maintainable C++ programs.
+This repository documents my learning journey through Python, covering fundamental programming concepts, data structures, object-oriented programming, data handling, and practical implementations.
 
-## About the Internship
+The primary goal is to strengthen programming fundamentals, develop problem-solving skills, and establish a foundation for further exploration in **Data Science, Machine Learning, and Generative AI**.
 
-| Detail               | Description                |
-| -------------------- | -------------------------- |
-| Organization         | CodSoft                    |
-| Internship           | C++ Programming Internship |
-| Duration             | 4 Weeks                    |
-| Programming Language | C++                        |
-| Development Focus    | Console-Based Applications |
-| Status               | Completed                  |
+## Repository Structure
 
-## Objectives
+The repository is organized topic-wise to maintain a structured and progressive learning approach.
 
-- Strengthen core C++ programming fundamentals.
-- Apply object-oriented programming concepts.
-- Improve logical thinking and problem-solving abilities.
-- Develop functional console-based applications.
-- Practice writing structured and readable code.
-- Gain practical experience with Git and GitHub.
+| No. | Topic | Description |
+|---|---|---|
+| 01 | Modules, Comments & pip | Working with Python modules, comments, and package management. |
+| 02 | Variables and Data Types | Understanding variables, data types, and type conversion. |
+| 03 | Strings | String operations, methods, and escape sequences. |
+| 04 | Lists and Tuples | Working with Python's built-in sequence data structures. |
+| 05 | Dictionaries and Sets | Understanding key-value mappings and unique collections. |
+| 06 | Conditional Expressions | Implementing decision-making and conditional logic. |
+| 07 | Operators | Exploring arithmetic, comparison, logical, and other operators. |
+| 08 | Loops | Practising iteration using `for` and `while` loops. |
+| 09 | File Handling | Reading from and writing to files. |
+| 10 | Error Handling | Managing exceptions using `try`, `except`, and related statements. |
+| 11 | Functions | Writing reusable functions and understanding function concepts. |
+| 12 | Classes | Exploring classes and introductory object-oriented programming. |
+| 13 | NumPy | Practising numerical computing and array operations. |
+| 14 | Pandas | Working with tabular data and DataFrame operations. |
+| 15 | OOP Concepts | Understanding classes, objects, and object-oriented programming fundamentals. |
+| 16 | Mini-Projects | Applying Python concepts through small practical projects. |
 
-## Repository Contents
+## Topics Covered
 
-This repository contains the C++ programs and tasks completed as part of the internship.
+### Python Fundamentals
+- Variables, data types, and type conversion
+- Strings and string manipulation
+- Lists, tuples, dictionaries, and sets
+- Conditional statements and loops
+- Operators and expressions
+- Functions and modules
+- File handling and exception handling
 
-Each program is organized to demonstrate the application of C++ concepts and programming fundamentals.
+### Object-Oriented Programming
+- Classes and objects
+- Attributes and methods
+- Basic object-oriented programming concepts
 
-> **Note:** Refer to the individual project folders and source files for implementation details.
+### Python Libraries
+- **NumPy:** Numerical computing, arrays, and mathematical operations.
+- **Pandas:** Data manipulation and working with structured datasets.
+
+### Mini-Projects
+A collection of small Python applications developed to apply programming concepts, strengthen logical thinking, and gain practical coding experience.
 
 ## Technologies & Tools
 
-- **C++** – Primary programming language.
-- **Git** – Version control.
-- **GitHub** – Source code management and project hosting.
-- **Visual Studio Code** – Development environment.
+- **Programming Language:** Python
+- **Libraries:** NumPy, Pandas
+- **Version Control:** Git
+- **Code Hosting:** GitHub
+- **Development Environment:** Visual Studio Code
 
 ## Getting Started
 
-Follow these steps to run the programs locally.
+You can explore and run the programs locally by following these steps.
 
 ### Prerequisites
 
-- A C++ compiler (GCC / MinGW).
-- Visual Studio Code or any preferred C++ IDE.
-- Basic knowledge of terminal commands.
+- Python installed on your system.
+- Git installed on your system.
+- A code editor such as Visual Studio Code.
 
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/pranaliningole/CodSoft-Cpp-Programming-Internship.git
+git clone https://github.com/pranaliningole/Python-Programming.git
 ```
 
 ### Navigate to the Project Directory
 
 ```bash
-cd CodSoft-Cpp-Programming-Internship
+cd Python-Programming
 ```
 
-### Compile a C++ Program
+### Run a Python Program
 
 ```bash
-g++ filename.cpp -o output
+python filename.py
 ```
 
-### Run the Program
+Replace `filename.py` with the name of the Python file you want to execute.
 
-**Windows:**
+## Learning Approach
 
-```bash
-.\output.exe
-```
+This repository follows a topic-wise learning approach, with an emphasis on:
 
-**Linux / macOS:**
+- Understanding programming concepts through implementation.
+- Practising problem-solving using Python.
+- Writing readable and structured code.
+- Exploring Python libraries for numerical and data analysis.
+- Applying theoretical concepts through mini-projects.
 
-```bash
-./output
-```
+## Future Direction
 
-Replace `filename.cpp` with the name of the source file you want to execute.
+This repository serves as a foundation for my continued development in:
 
-## Key Learnings
-
-Through this internship, I strengthened my understanding of:
-
-- C++ programming fundamentals.
-- Logical problem-solving and algorithmic thinking.
-- Writing modular and structured programs.
-- Developing interactive console-based applications.
-- Using Git and GitHub to manage and maintain code.
-
-## Internship Completion
-
-Successfully completed the **4-week C++ Programming Internship at CodSoft** in July 2026.
-
-The internship helped me build a stronger programming foundation and gain practical experience in developing C++ applications.
+- Data Science and Data Analysis
+- Machine Learning and Deep Learning
+- Natural Language Processing (NLP)
+- Generative AI and Large Language Models (LLMs)
 
 ## Contact
 
